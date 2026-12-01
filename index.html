@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数模电 · 信号与系统｜复习资料</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --card-hi:#1d212a;
+    --ink:#e8eaed; --ink-soft:#a7adb8; --line:#262b35;
+    --accent:#2ea89a; --accent-soft:#12312e;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    min-height:100vh; display:flex; flex-direction:column;
+    padding:clamp(24px,6vw,72px) clamp(18px,5vw,48px);
+  }
+  header{max-width:980px; margin:0 auto; width:100%}
+  .kicker{
+    display:inline-block; font-size:12px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--accent); background:var(--accent-soft); padding:5px 10px; border-radius:999px;
+  }
+  h1{
+    font-size:clamp(26px,4.4vw,40px); line-height:1.25; margin:18px 0 10px;
+    font-weight:700; letter-spacing:.01em;
+  }
+  .lede{color:var(--ink-soft); margin:0 0 6px; max-width:44em; font-size:clamp(14px,1.6vw,16px)}
+  main{max-width:980px; margin:clamp(28px,5vw,48px) auto 0; width:100%; flex:1}
+  .grid{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+  a.card{
+    display:flex; flex-direction:column; gap:12px; text-decoration:none; color:inherit;
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:clamp(20px,2.6vw,26px); transition:background .18s, border-color .18s, transform .18s;
+  }
+  a.card:hover,a.card:focus-visible{background:var(--card-hi); border-color:#3a4453; transform:translateY(-2px); outline:none}
+  a.card:focus-visible{box-shadow:0 0 0 3px rgba(46,168,154,.35)}
+  .card .top{display:flex; align-items:baseline; justify-content:space-between; gap:12px}
+  .card h2{margin:0; font-size:19px; font-weight:650}
+  .card .meta{font-size:12.5px; color:var(--ink-soft); white-space:nowrap}
+  .card p{margin:0; color:var(--ink-soft); font-size:14.5px}
+  .card .tags{display:flex; flex-wrap:wrap; gap:7px; margin-top:2px}
+  .tag{font-size:12px; color:#9fb4b1; background:#141a22; border:1px solid var(--line); border-radius:6px; padding:2px 8px}
+  .go{margin-top:auto; color:var(--accent); font-size:13.5px; font-weight:600}
+  .go::after{content:" →"}
+  footer{
+    max-width:980px; margin:clamp(32px,6vw,56px) auto 0; width:100%;
+    color:#6f7683; font-size:12.5px; border-top:1px solid var(--line); padding-top:16px;
+  }
+  footer code{background:#141a22; border:1px solid var(--line); border-radius:5px; padding:1px 6px; font-size:12px}
+  @media (prefers-reduced-motion:reduce){a.card{transition:none} a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <span class="kicker">学习资料</span>
+  <h1>数模电 · 信号与系统<br>复习总纲与题解</h1>
+  <p class="lede">公式已全部改为 KaTeX 真排版（分式上下叠、积分与根号使用数学字体），字体内嵌于页面内，<strong>离线可读、可直接打印成 PDF</strong>。</p>
+</header>
+
+<main>
+  <div class="grid">
+    <a class="card" href="review.html">
+      <div class="top"><h2>复习总纲</h2><span class="meta">一页速览</span></div>
+      <p>章节框架、核心公式、适用条件与易错点。按「定义 → 公式 → 条件 → 典型考法」组织，适合考前快速过一遍。</p>
+      <div class="tags"><span class="tag">电路分析</span><span class="tag">模拟电子</span><span class="tag">信号与系统</span></div>
+      <span class="go">开始阅读</span>
+    </a>
+
+    <a class="card" href="examples.html">
+      <div class="top"><h2>例题与作业题解</h2><span class="meta">129 题</span></div>
+      <p>按课程分类的题目、逐步解析与参考答案，附易错点提示。支持关键词搜索与题型筛选。</p>
+      <div class="tags"><span class="tag">数字电路 38</span><span class="tag">信号与系统 91</span><span class="tag">含解析</span></div>
+      <span class="go">开始刷题</span>
+    </a>
+  </div>
+</main>
+
+<footer>
+  纯静态页面，无外部依赖；公式排版由 <code>KaTeX</code> 预渲染与运行时渲染，字体已内联。
+</footer>
+</body>
+</html>

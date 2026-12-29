@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>数模电 · 信号与系统｜复习资料</title>
+<title>学习笔记</title>
 <style>
   :root{
     --bg:#0f1115; --card:#171a21; --card-hi:#1d212a;
     --ink:#e8eaed; --ink-soft:#a7adb8; --line:#262b35;
-    --accent:#2ea89a; --accent-soft:#12312e;
+    --accent:#5ed7c3; --accent-soft:#12312e;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -16,13 +16,14 @@
     margin:0; background:var(--bg); color:var(--ink);
     font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
     min-height:100vh; display:flex; flex-direction:column;
-    padding:clamp(24px,6vw,72px) clamp(18px,5vw,48px);
+    padding:clamp(24px,5vw,54px) clamp(18px,5vw,48px);
   }
   header{max-width:980px; margin:0 auto; width:100%}
-  .kicker{
-    display:inline-block; font-size:12px; letter-spacing:.18em; text-transform:uppercase;
-    color:var(--accent); background:var(--accent-soft); padding:5px 10px; border-radius:999px;
-  }
+  header{display:flex;align-items:center;justify-content:space-between}
+  header svg{width:35%}
+  .card .top{flex-wrap:wrap}
+  .grid a:first-child{border-color:#32645e;background:linear-gradient(120deg,#15302f,#171e25)}
+  @media(max-width:650px){header svg{display:none}}
   h1{
     font-size:clamp(26px,4.4vw,40px); line-height:1.25; margin:18px 0 10px;
     font-weight:700; letter-spacing:.01em;
@@ -55,13 +56,25 @@
 </head>
 <body>
 <header>
-  <span class="kicker">学习资料</span>
-  <h1>数模电 · 信号与系统<br>复习总纲与题解</h1>
-  <p class="lede">公式已全部改为 KaTeX 真排版（分式上下叠、积分与根号使用数学字体），字体内嵌于页面内，<strong>离线可读、可直接打印成 PDF</strong>。</p>
+  <div><h1>学习笔记</h1>
+  <p class="lede">概率论与数理统计 · 数模电 · 信号与系统</p></div>
+  <svg viewBox="0 0 342 100" aria-hidden="true">
+    <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" fill="none" stroke="#273440"/></pattern></defs>
+    <rect width="342" height="100" fill="url(#grid)"/>
+    <g stroke="#506270" fill="none"><path d="M0 52H158M180 82H342M260 10V90" stroke-dasharray="4 4"/>
+    <path stroke="#78b5ec" stroke-width="2.5" d="M0 52q20-78 40 0t40 0t40 0t40 0"/>
+    <path stroke="#5ed7c3" stroke-width="2.5" fill="#5ed7c31c" d="M180 82C237 82 230 16 260 16S283 82 340 82"/></g>
+  </svg>
 </header>
 
 <main>
   <div class="grid">
+    <a class="card" href="probability/index.html">
+      <div class="top"><h2>概率论错题</h2><span class="meta">13 组 · 15 题</span></div>
+      <p>按考点重做原题，勾选已掌握的题组。下次复习时，可以只看还没掌握的部分。</p>
+      <div class="tags"><span class="tag">无偏估计</span><span class="tag">正态分布</span><span class="tag">数字特征</span></div>
+      <span class="go">复习错题</span>
+    </a>
     <a class="card" href="review.html">
       <div class="top"><h2>复习总纲</h2><span class="meta">一页速览</span></div>
       <p>章节框架、核心公式、适用条件与易错点。按「定义 → 公式 → 条件 → 典型考法」组织，适合考前快速过一遍。</p>
@@ -70,8 +83,8 @@
     </a>
 
     <a class="card" href="transforms.html">
-      <div class="top"><h2>三大变换速查</h2><span class="meta">50 + 14 条</span></div>
-      <p>傅里叶、拉普拉斯、Z 三种变换对与傅里叶变换性质，按讲义星级标注重要度，每条附记忆点、易错提示与收敛域；另附拉氏 / Z 两套解题套路。支持关键词搜索、按星级筛选、逐行「已掌握」勾选。</p>
+      <div class="top"><h2>三大变换速查</h2><span class="meta">公式与性质</span></div>
+      <p>按星级查找变换对和傅里叶变换性质，复习收敛域、易错点和典型解题步骤。</p>
       <div class="tags"><span class="tag">傅里叶 28</span><span class="tag">拉普拉斯 12</span><span class="tag">Z 变换 11</span><span class="tag">解题套路</span></div>
       <span class="go">开始速查</span>
     </a>
@@ -86,7 +99,7 @@
 </main>
 
 <footer>
-  纯静态页面，无外部依赖；公式排版由 <code>KaTeX</code> 预渲染与运行时渲染，字体已内联。
+  复习进度保存在当前浏览器中。换设备或清除浏览器数据后，进度不会同步。
 </footer>
 </body>
 </html>

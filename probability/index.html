@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>概率论错题 · 学习笔记</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:32px 18px 80px;max-width:940px;background:#0f1115;color:#e8eaed;font:16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;color-scheme:dark}
+a,span,output{color:#5ed7c3;text-decoration:none}
+a:hover{text-decoration:underline}
+.row,form{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:clamp(28px,4vw,38px);margin:24px 0 0}
+p{color:#adb7c6;font-size:14px;margin:6px 0 18px}
+progress{width:100%;display:block;height:7px}
+input,progress{accent-color:#5ed7c3}
+form{padding:16px 0;flex-wrap:wrap}
+input[type=search],select,button{font:inherit;font-size:15px;background:#1d212a;border:1px solid #394453;padding:9px 12px;border-radius:9px;color:inherit}
+input[type=search]{flex:1;min-width:0;width:100%}
+label{display:flex;align-items:center;font-size:14px;white-space:nowrap;cursor:pointer;min-height:40px;color:#c3ccda}
+input[type=checkbox]{width:17px;height:17px;margin:0 7px 0 0}
+article{background:#171a21;border:1px solid #2b323e;padding:4px 18px 18px;margin:0 0 20px;border-radius:15px;break-inside:avoid}
+article:has(:checked){border-color:#32645e}
+h2{font-size:17px;font-weight:600;margin:12px 0}
+span{margin-right:12px;font:16px Consolas,monospace}
+article a{display:block;background:white;border-radius:7px;overflow:hidden;cursor:zoom-in}
+img{display:block;width:100%;height:auto}
+button{cursor:pointer}
+:focus-visible{outline:2px solid #5ed7c3;outline-offset:3px}
+@media(max-width:580px){
+ body{padding:18px 12px}
+ form{gap:8px}input[type=search]{flex-basis:100%}
+ article{padding:0 7px 7px}h2{font-size:15px}span{margin-right:6px}
+ .row{gap:6px}output{font-size:14px}
+}
+@media print{
+ body{background:white;color:black;padding:0}
+ header,form,label,#empty{display:none}
+ article{background:white;border:0;padding:0}
+ span{color:black}
+}
+</style>
+</head>
+<body>
+<header>
+<a href="../index.html">← 学习笔记</a>
+<div class="row"><h1>概率论错题</h1><output id="count" aria-live="polite"></output></div>
+<p id="note">13 组原题，共 15 题。点击图片可在新标签页放大查看，复习进度保存在本机浏览器。</p>
+<progress value="0" max="13" aria-label="已掌握题组"></progress>
+<form role="search" autocomplete="off">
+<input type="search" placeholder="搜索题名、考点或编号" aria-label="搜索错题">
+<select aria-label="筛选考点"><option value="">全部考点</option></select>
+<label><input type="checkbox" id="remaining">只看未掌握</label>
+</form>
+<p id="empty" hidden>没有符合条件的题组。 <button type="button">显示全部</button></p>
+</header>
+<main>
+<article data-topic="抽样分布">
+  <div class="row"><h2><span>01</span>t 分布的构造</h2>
+    <label><input type="checkbox" value="01">已掌握</label></div>
+  <a href="images/01.png" target="_blank" rel="noopener" aria-label="查看原图，t 分布的构造"><img src="images/01.png" alt="t 分布的构造"></a>
+</article>
+<article data-topic="数字特征">
+  <div class="row"><h2><span>02</span>圆盘内随机点到圆心的距离期望</h2>
+    <label><input type="checkbox" value="02">已掌握</label></div>
+  <a href="images/02.png" target="_blank" rel="noopener" aria-label="查看原图，圆盘内随机点到圆心的距离期望"><img src="images/02.png" alt="圆盘内随机点到圆心的距离期望"></a>
+</article>
+<article data-topic="区间估计">
+  <div class="row"><h2><span>03</span>正态总体均值的置信区间</h2>
+    <label><input type="checkbox" value="03">已掌握</label></div>
+  <a href="images/03.png" target="_blank" rel="noopener" aria-label="查看原图，正态总体均值的置信区间"><img src="images/03.png" alt="正态总体均值的置信区间"></a>
+</article>
+<article data-topic="极限定理">
+  <div class="row"><h2><span>04</span>依概率收敛的定义</h2>
+    <label><input type="checkbox" value="04">已掌握</label></div>
+  <a href="images/04.png" target="_blank" rel="noopener" aria-label="查看原图，依概率收敛的定义"><img src="images/04.png" alt="依概率收敛的定义"></a>
+</article>
+<article data-topic="无偏估计">
+  <div class="row"><h2><span>05</span>均值的无偏估计（原图未含选项）</h2>
+    <label><input type="checkbox" value="05">已掌握</label></div>
+  <a href="images/05.png" target="_blank" rel="noopener" aria-label="查看原图，均值的无偏估计（原图未含选项）"><img src="images/05.png" alt="均值的无偏估计（原图未含选项）"></a>
+</article>
+<article data-topic="无偏估计">
+  <div class="row"><h2><span>06</span>标准差的无偏估计</h2>
+    <label><input type="checkbox" value="06">已掌握</label></div>
+  <a href="images/06.png" target="_blank" rel="noopener" aria-label="查看原图，标准差的无偏估计"><img src="images/06.png" alt="标准差的无偏估计"></a>
+</article>
+<article data-topic="常见分布 极限定理 无偏估计">
+  <div class="row"><h2><span>07</span>泊松分布、切比雪夫不等式与样本方差</h2>
+    <label><input type="checkbox" value="07">已掌握</label></div>
+  <a href="images/07.png" target="_blank" rel="noopener" aria-label="查看原图，泊松分布、切比雪夫不等式与样本方差"><img src="images/07.png" alt="泊松分布、切比雪夫不等式与样本方差"></a>
+</article>
+<article data-topic="数字特征">
+  <div class="row"><h2><span>08</span>独立同分布随机变量的乘积期望</h2>
+    <label><input type="checkbox" value="08">已掌握</label></div>
+  <a href="images/08.png" target="_blank" rel="noopener" aria-label="查看原图，独立同分布随机变量的乘积期望"><img src="images/08.png" alt="独立同分布随机变量的乘积期望"></a>
+</article>
+<article data-topic="无偏估计">
+  <div class="row"><h2><span>09</span>无偏估计的判断</h2>
+    <label><input type="checkbox" value="09">已掌握</label></div>
+  <a href="images/09.png" target="_blank" rel="noopener" aria-label="查看原图，无偏估计的判断"><img src="images/09.png" alt="无偏估计的判断"></a>
+</article>
+<article data-topic="常见分布 数字特征">
+  <div class="row"><h2><span>10</span>指数分布的变量变换与期望</h2>
+    <label><input type="checkbox" value="10">已掌握</label></div>
+  <a href="images/10.png" target="_blank" rel="noopener" aria-label="查看原图，指数分布的变量变换与期望"><img src="images/10.png" alt="指数分布的变量变换与期望"></a>
+</article>
+<article data-topic="常见分布">
+  <div class="row"><h2><span>11</span>正态分布的标准化与对称性</h2>
+    <label><input type="checkbox" value="11">已掌握</label></div>
+  <a href="images/11.png" target="_blank" rel="noopener" aria-label="查看原图，正态分布的标准化与对称性"><img src="images/11.png" alt="正态分布的标准化与对称性"></a>
+</article>
+<article data-topic="无偏估计">
+  <div class="row"><h2><span>12</span>样本二阶中心矩的期望</h2>
+    <label><input type="checkbox" value="12">已掌握</label></div>
+  <a href="images/12.png" target="_blank" rel="noopener" aria-label="查看原图，样本二阶中心矩的期望"><img src="images/12.png" alt="样本二阶中心矩的期望"></a>
+</article>
+<article data-topic="数字特征">
+  <div class="row"><h2><span>13</span>线性组合的相关系数</h2>
+    <label><input type="checkbox" value="13">已掌握</label></div>
+  <a href="images/13.png" target="_blank" rel="noopener" aria-label="查看原图，线性组合的相关系数"><img src="images/13.png" alt="线性组合的相关系数"></a>
+</article>
+</main>
+<script>
+const form=document.querySelector('form');
+const [query,topic,remaining]=form.elements;
+const cards=[...document.querySelectorAll('article')];
+const boxes=cards.map(card=>card.querySelector('input'));
+const empty=document.querySelector('#empty');
+const meter=document.querySelector('progress');
+const key='shumodian.probability.v1';
+const topics=new Set(cards.flatMap(card=>card.dataset.topic.split(' ')));
+for(const name of topics) topic.add(new Option(name,name));
+function temporary(){
+  document.querySelector('#note').textContent='点击图片可放大查看。当前浏览器无法保存进度，刷新后勾选会丢失。';
+}
+try{
+  const saved=JSON.parse(localStorage.getItem(key)||'[]');
+  boxes.forEach(box=>box.checked=saved.includes(box.value));
+}catch{temporary()}
+function update(){
+  const term=query.value.trim().toLowerCase();
+  cards.forEach((card,i)=>{
+    const tags=card.dataset.topic;
+    const title=card.querySelector('h2').textContent;
+    card.hidden=!(title+' '+tags).toLowerCase().includes(term)
+      || !tags.includes(topic.value) || (remaining.checked && boxes[i].checked);
+  });
+  empty.hidden=cards.some(card=>!card.hidden);
+  meter.max=cards.length;
+  meter.value=boxes.filter(box=>box.checked).length;
+  document.querySelector('#count').textContent='已掌握 '+meter.value+' / '+meter.max+' 组';
+}
+form.onsubmit=e=>e.preventDefault();
+form.oninput=update;
+empty.querySelector('button').onclick=()=>{form.reset();update()};
+document.querySelector('main').onchange=()=>{
+  try{
+    localStorage.setItem(key,JSON.stringify(boxes.filter(box=>box.checked).map(box=>box.value)));
+  }catch{temporary()}
+  update();
+};
+update();
+</script>
+</body>
+</html>

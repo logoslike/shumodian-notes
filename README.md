@@ -1,4 +1,8 @@
-﻿# 数模电 · 信号与系统 复习资料
+﻿# 学习笔记
+
+[打开学习笔记](https://logoslike.github.io/shumodian-notes/)，或直接进入[概率论错题](https://logoslike.github.io/shumodian-notes/probability/)。
+
+## 数模电与信号系统
 
 三个可直接打开的静态页面，公式用 [KaTeX](https://katex.org/) 排版，样式与字体全部内联，**离线可用、可直接打印为 PDF**。
 
